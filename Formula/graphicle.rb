@@ -5,28 +5,28 @@
 class Graphicle < Formula
   desc "Persistent source-backed memory and code knowledge graphs for your work"
   homepage "https://github.com/graphicle-ai/graphicle"
-  version "0.1.19"
+  version "0.1.20"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.19/graphicle-0.1.19-aarch64-apple-darwin.tar.gz"
-      sha256 "3969ca6897ac978e79514d92a48da587e344e796ccb993a6a10fc955a1c70ee2"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.20/graphicle-0.1.20-aarch64-apple-darwin.tar.gz"
+      sha256 "4d943f9d2e13f960d9a0ec806d6f3fbf8f44f5d9d21faca743c6d4fbf1e56181"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.19/graphicle-0.1.19-x86_64-apple-darwin.tar.gz"
-      sha256 "3d21ad9712c52547ca4c8f479da71fb6cb397de28b3de9241b7ac088cccb1390"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.20/graphicle-0.1.20-x86_64-apple-darwin.tar.gz"
+      sha256 "4a7d3ea2ad842e53e1196df4ba5838fe8a6efa9f507fc74be9153d6b26f3931d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.19/graphicle-0.1.19-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9f4e53f70f2357f7872783fce569693bd69e123a5ffde9fecdd4c59b3f785a58"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.20/graphicle-0.1.20-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5e30110306662386e144baec9db32fc6e756b2f41c251a4113cb4a0cbb4cf04c"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.19/graphicle-0.1.19-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3210eed45103b8c2656f7caabae2c5d4479473f15482f852ac62716224ee9e2a"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.20/graphicle-0.1.20-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8a55d4b2f285485a648f13270816e6add340b83ae470ac7f339083f3580f89ea"
     end
   end
 
