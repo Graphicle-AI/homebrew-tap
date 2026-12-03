@@ -5,28 +5,28 @@
 class Graphicle < Formula
   desc "Persistent source-backed memory and code knowledge graphs for your work"
   homepage "https://github.com/graphicle-ai/graphicle"
-  version "0.1.21"
+  version "0.1.22"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.21/graphicle-0.1.21-aarch64-apple-darwin.tar.gz"
-      sha256 "fa226f9e31689f37d7d063716204a793e9d224af572fb8e97137142dadb9f110"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.22/graphicle-0.1.22-aarch64-apple-darwin.tar.gz"
+      sha256 "7ab85ecdaf65857daa67c685861e2764db36701e62d224beba9646eba2a2abf1"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.21/graphicle-0.1.21-x86_64-apple-darwin.tar.gz"
-      sha256 "e72009ae93109c2d92e542bdbf0dca7a65e2696e9b70a0d410b93be1637899dd"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.22/graphicle-0.1.22-x86_64-apple-darwin.tar.gz"
+      sha256 "b5455e72b6b31dda48a4706ed2c1490a5819e136695f499ef570963adad5ae34"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.21/graphicle-0.1.21-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "83f3606bbf125a9074824f94b1593ff472698d1ab5f6140804979bfeddaa2dae"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.22/graphicle-0.1.22-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "87be21272744e8f73aeb3bf25b7112a4dc7ea38346d7b583fda500b08a126e68"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.21/graphicle-0.1.21-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c507806baf194d81150453fedcc96cea3beb34d8216dd3eef6a35d36f0ba299b"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.22/graphicle-0.1.22-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5b2f21c0aef17e7537ca54f6d2aee72e547277b1066d52bda521ab6243aa3df3"
     end
   end
 
