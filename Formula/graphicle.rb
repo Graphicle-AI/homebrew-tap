@@ -5,28 +5,28 @@
 class Graphicle < Formula
   desc "Persistent source-backed memory and code knowledge graphs for your work"
   homepage "https://github.com/graphicle-ai/graphicle"
-  version "0.1.23"
+  version "0.1.24"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.23/graphicle-0.1.23-aarch64-apple-darwin.tar.gz"
-      sha256 "0f1dd574d55b3d7a5966b51b09b47770767316acf50e11b1b57ffd12b922c65f"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.24/graphicle-0.1.24-aarch64-apple-darwin.tar.gz"
+      sha256 "f8ae22da66ede9eeaa5fbc59f6a83da73f8b91b7270744b6d3f795b81718bf8c"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.23/graphicle-0.1.23-x86_64-apple-darwin.tar.gz"
-      sha256 "b8773bf2cbb2623a8ed2835c97d3b6acb30a370fb220e6d4ae75decdb8e1c630"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.24/graphicle-0.1.24-x86_64-apple-darwin.tar.gz"
+      sha256 "699e74d800334d639d0821fd840895858c69df800c55ff31f23a6bff04a5afa5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.23/graphicle-0.1.23-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "90c048949e04ea57c7a2446e3f19292ae68d8027abca44af4b7652546e0fe790"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.24/graphicle-0.1.24-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "43964d43291318ab29af7ab8e2b77f2f5068d6527d8404a6321ca10c6c5d57b3"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.23/graphicle-0.1.23-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8cc3b2b74c37b6b5abee8ccbd3378ffac5b4dc0a6ba11e357cd8e7067ab0bd9e"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.24/graphicle-0.1.24-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8a5a39cd488236bf939014e0e4327c0c1af3daad10f09ce187f91e20fb250cff"
     end
   end
 
