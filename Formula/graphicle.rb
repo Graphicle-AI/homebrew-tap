@@ -5,28 +5,28 @@
 class Graphicle < Formula
   desc "Persistent source-backed memory and code knowledge graphs for your work"
   homepage "https://github.com/graphicle-ai/graphicle"
-  version "0.1.24"
+  version "0.1.25"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.24/graphicle-0.1.24-aarch64-apple-darwin.tar.gz"
-      sha256 "f8ae22da66ede9eeaa5fbc59f6a83da73f8b91b7270744b6d3f795b81718bf8c"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.25/graphicle-0.1.25-aarch64-apple-darwin.tar.gz"
+      sha256 "fa92f42fdbe16cde90990d6b55f3190b296bffb01a53072a08407bc139940858"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.24/graphicle-0.1.24-x86_64-apple-darwin.tar.gz"
-      sha256 "699e74d800334d639d0821fd840895858c69df800c55ff31f23a6bff04a5afa5"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.25/graphicle-0.1.25-x86_64-apple-darwin.tar.gz"
+      sha256 "a13a8c7a4ba0bc4f85c156c591916220ae8bb0b4ab189557ebc1ea78c39404e9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.24/graphicle-0.1.24-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "43964d43291318ab29af7ab8e2b77f2f5068d6527d8404a6321ca10c6c5d57b3"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.25/graphicle-0.1.25-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a7289c7c37ee584e1eecf2a47ff99d1aec4c100000b1fa8d82df9602b693fb3e"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.24/graphicle-0.1.24-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8a5a39cd488236bf939014e0e4327c0c1af3daad10f09ce187f91e20fb250cff"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.25/graphicle-0.1.25-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b82660a256a52367636d1db9e6bf32fe74fda770e3b2d5bd88030e56ac8a5eb7"
     end
   end
 
