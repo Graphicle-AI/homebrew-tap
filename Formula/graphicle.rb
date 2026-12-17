@@ -5,28 +5,28 @@
 class Graphicle < Formula
   desc "Persistent source-backed memory and code knowledge graphs for your work"
   homepage "https://github.com/graphicle-ai/graphicle"
-  version "0.1.25"
+  version "0.1.26"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.25/graphicle-0.1.25-aarch64-apple-darwin.tar.gz"
-      sha256 "fa92f42fdbe16cde90990d6b55f3190b296bffb01a53072a08407bc139940858"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.26/graphicle-0.1.26-aarch64-apple-darwin.tar.gz"
+      sha256 "17632b27d224e1a414fe805fec1c048051961e0da5343316c38af9e1a326e522"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.25/graphicle-0.1.25-x86_64-apple-darwin.tar.gz"
-      sha256 "a13a8c7a4ba0bc4f85c156c591916220ae8bb0b4ab189557ebc1ea78c39404e9"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.26/graphicle-0.1.26-x86_64-apple-darwin.tar.gz"
+      sha256 "5f7fe94713bed1efd4f7cacf177139e4ad13b41ced46e519908324428306f28f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.25/graphicle-0.1.25-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a7289c7c37ee584e1eecf2a47ff99d1aec4c100000b1fa8d82df9602b693fb3e"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.26/graphicle-0.1.26-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "6ff4394b334c9b0e0a5a58e07e726b34810569ab776b02d12e26b7424f841118"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.25/graphicle-0.1.25-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b82660a256a52367636d1db9e6bf32fe74fda770e3b2d5bd88030e56ac8a5eb7"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.26/graphicle-0.1.26-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9e6a641cbd51046c221d46fa0db3c5a748f87949d933b27e80db1d7ed0f790c0"
     end
   end
 
