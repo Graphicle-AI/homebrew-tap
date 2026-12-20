@@ -5,28 +5,28 @@
 class Graphicle < Formula
   desc "Persistent source-backed memory and code knowledge graphs for your work"
   homepage "https://github.com/graphicle-ai/graphicle"
-  version "0.1.26"
+  version "0.1.27"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.26/graphicle-0.1.26-aarch64-apple-darwin.tar.gz"
-      sha256 "17632b27d224e1a414fe805fec1c048051961e0da5343316c38af9e1a326e522"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.27/graphicle-0.1.27-aarch64-apple-darwin.tar.gz"
+      sha256 "3a2d37a02fffe328c3cb08af0d8db6807367f13e3fc8262c5bb9ec71b9ce2bee"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.26/graphicle-0.1.26-x86_64-apple-darwin.tar.gz"
-      sha256 "5f7fe94713bed1efd4f7cacf177139e4ad13b41ced46e519908324428306f28f"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.27/graphicle-0.1.27-x86_64-apple-darwin.tar.gz"
+      sha256 "5f8e5de94ba703c5b017de90982b1b7ea6b1f22ef0b0e1f3f668612e59f85e14"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.26/graphicle-0.1.26-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6ff4394b334c9b0e0a5a58e07e726b34810569ab776b02d12e26b7424f841118"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.27/graphicle-0.1.27-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d1211f9cc3ac79b1580064c1bf88af13de6749419e787fdf7a11b6d3207c0328"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.26/graphicle-0.1.26-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9e6a641cbd51046c221d46fa0db3c5a748f87949d933b27e80db1d7ed0f790c0"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.27/graphicle-0.1.27-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e1117e1b376e9642838fce60cfb25551628f41eb686a1e1718ba533ebede195b"
     end
   end
 
