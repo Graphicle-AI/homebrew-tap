@@ -5,28 +5,28 @@
 class Graphicle < Formula
   desc "Persistent source-backed memory and code knowledge graphs for your work"
   homepage "https://github.com/graphicle-ai/graphicle"
-  version "0.1.30"
+  version "0.1.31"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.30/graphicle-0.1.30-aarch64-apple-darwin.tar.gz"
-      sha256 "67676c2056415b40c9abc994da88bbe32771e745133adf97b4d19008790656a0"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.31/graphicle-0.1.31-aarch64-apple-darwin.tar.gz"
+      sha256 "0f9b72287c6da045dba47b31b70f6a05c58ed55dfb11292377643971bcd7c22f"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.30/graphicle-0.1.30-x86_64-apple-darwin.tar.gz"
-      sha256 "cf6eade607b46d676eec9471834340ea4e1b70c6b0e61f206bc12c688dbf4624"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.31/graphicle-0.1.31-x86_64-apple-darwin.tar.gz"
+      sha256 "2d6137629004a63db104212ff7f01ae05038eae263538ddddbb0efb039cbe2c4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.30/graphicle-0.1.30-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c87e3e829d1174bf0367ca10b7bbe91daf28f3f6bb7d839cec2b8d4cddfa87c4"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.31/graphicle-0.1.31-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "991eeb98eece5b58c21d617cad53651e99a47d74ddbce21e8634ce7244112031"
     end
     on_intel do
-      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.30/graphicle-0.1.30-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6bbc31bdf107f34cfba21feb07f09c28ca55bc9c6627e19d897cb84f9afd2a0f"
+      url "https://github.com/graphicle-ai/graphicle/releases/download/v0.1.31/graphicle-0.1.31-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a75297ef57436622b27c73c63e4856bf64f94a72d36dc9000b9d69eacec50ce6"
     end
   end
 
